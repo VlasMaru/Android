@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:layout_gravity="center"
+    >
+
+    <TextView
+        android:id="@+id/Greetings"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="start"
+        android:text="Добро пожаловать!"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.232" />
+
+    <TextView
+        android:id="@+id/Entering"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Вход"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/Greetings"
+        app:layout_constraintVertical_bias="0.235" />
+
+    <EditText
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="44dp"
+        android:hint="Введите email"
+        android:inputType="textEmailAddress"
+        app:layout_constraintEnd_toEndOf="@+id/Entering"
+        app:layout_constraintStart_toStartOf="@+id/Entering"
+        app:layout_constraintTop_toBottomOf="@+id/Entering" />
+
+
+    <EditText
+        android:id="@+id/Password_2"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="120dp"
+        android:hint="Введите пароль"
+        android:inputType="textPassword"
+        app:layout_constraintEnd_toEndOf="@+id/Entering"
+        app:layout_constraintStart_toStartOf="@+id/Entering"
+        app:layout_constraintTop_toBottomOf="@+id/Entering" />
+
+    <CheckBox
+        android:id="@+id/checkBox"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="44dp"
+        android:text="Не выходить"
+        app:layout_constraintEnd_toEndOf="@+id/Password_2"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="@+id/Password_2"
+        app:layout_constraintTop_toBottomOf="@+id/Password_2"/>
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="36dp"
+        android:backgroundTint="#CA2A2A"
+        android:text="Войти"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="@+id/Password_2"
+        app:layout_constraintStart_toStartOf="@+id/Password_2"
+        app:layout_constraintTop_toBottomOf="@+id/checkBox">
+
+    </Button>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
